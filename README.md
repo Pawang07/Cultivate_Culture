@@ -1,4 +1,4 @@
-# gdsc1
+<img width="1913" height="1033" alt="Screenshot 2025-09-22 165347" src="https://github.com/user-attachments/assets/58d23eb5-d502-4fa7-9a79-8881f463af41" /># gdsc1
 
 # CultivateCulture – Connecting Farmers & Foreigners 🌱
 
@@ -27,7 +27,10 @@ CultivateCulture is a responsive web platform aimed at bridging the gap between 
 - Integrated payment gateway for bookings
 
 ## 📸 Screenshots
-_(Add screenshots of your pages here)_
+<img width="1913" height="1033" alt="Screenshot 2025-09-22 165347" src="https://github.com/user-attachments/assets/cae1ebed-26c1-464b-950e-ae61287bcb42" />
+
+
+
 
 ## 📄 License
 This project is open for educational and demonstration purposes.
